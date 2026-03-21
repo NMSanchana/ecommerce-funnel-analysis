@@ -1,3 +1,6 @@
 pandas
 numpy
 matplotlib
+sqlalchemy
+pymysql
+mysql-connector-python
