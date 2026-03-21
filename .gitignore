@@ -4,3 +4,4 @@ __pycache__/
 venv/
 .venv/
 data/ecommerce_funnel_data.csv
+.vscode/
